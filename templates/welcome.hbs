@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Bem-vindo, {{name}}!</title>
+    <style>
+        body, table, td, p, a, li, blockquote {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        
+        table, td {
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f4f4f4;
+        }
+        
+        /* Container principal usando tabela */
+        .email-container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            margin: 0;
+            font-size: 16px;
+            color: #ffffff;
+            opacity: 0.9;
+        }
+        
+        .welcome-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        /* Conteúdo */
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .greeting {
+            font-size: 24px;
+            color: #333333;
+            margin: 0 0 20px 0;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .message {
+            font-size: 16px;
+            color: #555555;
+            margin: 0 0 30px 0;
+            line-height: 1.6;
+            text-align: center;
+        }
+        
+        /* Caixa de destaque */
+        .highlight-box {
+            background-color: #f8f9ff;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .highlight-box h3 {
+            margin: 0 0 15px 0;
+            font-size: 18px;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+            font-size: 15px;
+            color: #555555;
+            line-height: 1.5;
+        }
+        
+        /* Features usando tabela */
+        .features-table {
+            width: 100%;
+            margin: 30px 0;
+        }
+        
+        .feature-item {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px;
+            text-align: center;
+            vertical-align: top;
+            width: 33.33%;
+        }
+        
+        .feature-icon {
+            font-size: 28px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .feature-item h4 {
+            margin: 0 0 8px 0;
+            font-size: 16px;
+            color: #333333;
+            font-weight: bold;
+        }
+        
+        .feature-item p {
+            margin: 0;
+            font-size: 14px;
+            color: #666666;
+            line-height: 1.4;
+        }
+        
+        /* Botão */
+        .btn-container {
+            text-align: center;
+            margin: 35px 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #667eea;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn:hover {
+            background-color: #5a67d8;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        .divider {
+            height: 2px;
+            background-color: #667eea;
+            margin: 20px auto;
+            width: 60px;
+        }
+        
+        .signature p {
+            margin: 5px 0;
+            font-size: 15px;
+            color: #333333;
+        }
+        
+        .signature .name {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 17px;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .social-links a:hover {
+            color: #764ba2;
+        }
+        
+        /* Responsivo */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+            }
+            
+            .header {
+                padding: 30px 20px !important;
+            }
+            
+            .header h1 {
+                font-size: 24px !important;
+            }
+            
+            .content {
+                padding: 30px 20px !important;
+            }
+            
+            .greeting {
+                font-size: 20px !important;
+            }
+            
+            .message {
+                font-size: 15px !important;
+            }
+            
+            .feature-item {
+                display: block !important;
+                width: 100% !important;
+                margin-bottom: 15px !important;
+            }
+            
+            .footer {
+                padding: 25px 20px !important;
+            }
+            
+            .social-links a {
+                display: block !important;
+                margin: 5px 0 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f4f4f4;">
+        <tr>
+            <td align="center" style="padding: 20px 0;">
+                
+                <table class="email-container" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    
+                    <tr>
+                        <td class="header">
+                            <span class="welcome-icon">🎉</span>
+                            <h1>Bem-vindo, {{name}}!</h1>
+                            <p>Sua jornada começa agora</p>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="content">
+                            <h2 class="greeting">Olá, {{name}}! 👋</h2>
+                            
+                            <p class="message">
+                                Estamos <strong>extremamente felizes</strong> em recebê-lo em nossa plataforma! 
+                                Você acabou de se juntar a uma comunidade incrível de pessoas que, assim como você, 
+                                buscam excelência e inovação.
+                            </p>
+                            
+                            <div class="highlight-box">
+                                <h3>🚀 Pronto para decolar?</h3>
+                                <p>Tudo está configurado e pronto para você começar a explorar todas as funcionalidades incríveis que preparamos especialmente para você!</p>
+                            </div>
+                            
+                            <table class="features-table" role="presentation" cellspacing="10" cellpadding="0" border="0">
+                                <tr>
+                                    <td class="feature-item">
+                                        <span class="feature-icon">⚡</span>
+                                        <h4>Performance</h4>
+                                        <p>Velocidade e eficiência em tudo que você faz</p>
+                                    </td>
+                                    <td class="feature-item">
+                                        <span class="feature-icon">🎨</span>
+                                        <h4>Design Moderno</h4>
+                                        <p>Interface bonita e intuitiva para melhor experiência</p>
+                                    </td>
+                                    <td class="feature-item">
+                                        <span class="feature-icon">🔒</span>
+                                        <h4>Segurança</h4>
+                                        <p>Seus dados protegidos com a mais alta tecnologia</p>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            {{#if actionUrl}}
+                            <div class="btn-container">
+                                <a href="{{actionUrl}}" class="btn">Começar Agora</a>
+                            </div>
+                            {{/if}}
+                            
+                            <p class="message">
+                                Se tiver qualquer dúvida, nossa equipe de suporte está sempre pronta para ajudar. 
+                                Não hesite em nos contatar! 💬
+                            </p>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="footer">
+                            <div class="divider"></div>
+                            
+                            <div class="signature">
+                                <p>Com carinho,</p>
+                                <p class="name">{{fromName}}</p>
+                                <p style="font-size: 14px; color: #6c757d;">Equipe de Desenvolvimento</p>
+                            </div>
+                            
+                            <div class="social-links">
+                                <a href="https://github.com/KauanCleuton" target="_blank">GitHub</a>
+                                <a href="#" target="_blank">LinkedIn</a>
+                                <a href="#" target="_blank">Website</a>
+                                <a href="mailto:{{fromEmail}}">Suporte</a>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                </table>
+                
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
